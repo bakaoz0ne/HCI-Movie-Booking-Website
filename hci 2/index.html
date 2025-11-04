@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CINEMA FLIX - Movie Ticket Booking</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Original Landing Page (shown before sign in) -->
+    <div class="main-container" id="originalHomePage">
+        <!-- Top Navigation Bar -->
+        <nav class="top-bar">
+            <div class="top-bar-container">
+                <div class="logo">CINEMA FLIX</div>
+                <div class="nav-items">
+                    <button class="nav-button active">Movies</button>
+                    <button class="nav-button events-btn">
+                        <svg class="events-icon" viewBox="0 0 217 74.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="216.49" height="74.5" rx="43" fill="#E55757"/>
+                        </svg>
+                        <span class="events-text">Events</span>
+                    </button>
+                    <button class="nav-button location-btn">Set Location</button>
+                    <div class="search-container">
+                        <input type="text" class="search-input" placeholder="Search">
+                        <svg class="search-icon" width="45" height="45" viewBox="0 0 45 45" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="15" stroke="#000000" stroke-width="8" fill="none"/>
+                            <line x1="30" y1="30" x2="40" y2="40" stroke="#000000" stroke-width="8" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <button class="nav-button profile-btn">
+                        <div class="profile-avatar"></div>
+                        <span>Profile</span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section - Avengers -->
+        <section class="hero-section">
+            <div class="hero-background">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <div class="trending-badge">Trending #1</div>
+                    <h1 class="hero-title">AVENGERS: ENDGAME</h1>
+                    <p class="hero-description">Avengers: Endgame is the climactic finale to Marvel's Infinity Saga, where the remaining Avengers must find a way to reverse Thanos's universe-altering snap</p>
+                    <button class="book-now-btn">Book Now</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular Movies Section -->
+        <section class="popular-movies-section">
+            <div class="popular-movies-container">
+                <h2 class="popular-movies-title">Popular Movies</h2>
+                <div class="movies-grid">
+                    <div class="movie-card">
+                        <div class="movie-placeholder">Movie 1</div>
+                        <button class="movie-book-btn">Book Now</button>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-placeholder">Movie 2</div>
+                        <button class="movie-book-btn">Book Now</button>
+                    </div>
+                    <div class="movie-card">
+                        <div class="movie-placeholder">Movie 3</div>
+                        <button class="movie-book-btn">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Authenticated Home Page (shown after sign in/register) -->
+    <div class="page-overlay authenticated-home-page" id="authenticatedHomePage">
+        <div class="authenticated-main">
+            <!-- Top Navigation Bar -->
+            <nav class="top-bar">
+                <div class="top-bar-container">
+                    <div class="logo">CINEMA FLIX</div>
+                    <div class="nav-items">
+                        <button class="nav-button active">Movies</button>
+                        <button class="nav-button events-btn">
+                            <svg class="events-icon" viewBox="0 0 217 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="216.49" height="96.39" rx="50" fill="#E55757"/>
+                            </svg>
+                            <span class="events-text">Events</span>
+                        </button>
+                        <button class="nav-button location-btn">Set Location</button>
+                        <div class="search-container">
+                            <input type="text" class="search-input" placeholder="Search">
+                            <svg class="search-icon" width="45" height="45" viewBox="0 0 45 45" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="20" cy="20" r="15" stroke="#000000" stroke-width="8" fill="none"/>
+                                <line x1="30" y1="30" x2="40" y2="40" stroke="#000000" stroke-width="8" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <button class="nav-button profile-btn">
+                            <div class="profile-avatar"></div>
+                            <span>Profile</span>
+                        </button>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Hero Section - Avengers -->
+            <section class="hero-section">
+                <div class="hero-background">
+                    <div class="hero-overlay"></div>
+                    <div class="hero-content">
+                        <div class="trending-badge">Trending #1</div>
+                        <h1 class="hero-title">AVENGERS: ENDGAME</h1>
+                        <p class="hero-description">Avengers: Endgame is the climactic finale to Marvel's Infinity Saga, where the remaining Avengers must find a way to reverse Thanos's universe-altering snap</p>
+                        <button class="book-now-btn authenticated-book-btn">Book Now</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Popular Movies Section -->
+            <section class="popular-movies-section">
+                <div class="popular-movies-container">
+                    <h2 class="popular-movies-title">Popular Movies</h2>
+                    <div class="movies-grid">
+                        <div class="movie-card">
+                            <div class="movie-placeholder">Movie 1</div>
+                            <button class="movie-book-btn authenticated-movie-book-btn">Book Now</button>
+                        </div>
+                        <div class="movie-card">
+                            <div class="movie-placeholder">Movie 2</div>
+                            <button class="movie-book-btn authenticated-movie-book-btn">Book Now</button>
+                        </div>
+                        <div class="movie-card">
+                            <div class="movie-placeholder">Movie 3</div>
+                            <button class="movie-book-btn authenticated-movie-book-btn">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    
+    <!-- Booking/Profile Modal -->
+    <div class="modal-overlay" id="bookingModal">
+        <div class="modal-container">
+            <div class="modal-logo">CINEMA FLIX</div>
+            <div class="modal-content">
+                <div class="seat-select-area"></div>
+                <div class="modal-divider"></div>
+                <div class="modal-left-section">
+                    <div class="modal-question">Already User?</div>
+                    <button class="modal-button sign-in-btn">Sign In</button>
+                </div>
+                <div class="modal-right-section">
+                    <div class="modal-question">New User?</div>
+                    <button class="modal-button register-btn">Register</button>
+                </div>
+            </div>
+            <button class="modal-close" id="closeModal">×</button>
+        </div>
+    </div>
+
+    <!-- Sign In Modal -->
+    <div class="modal-overlay signin-modal" id="signInModal">
+        <div class="signin-container">
+            <div class="signin-logo">CINEMA FLIX</div>
+            <h1 class="signin-title">Sign In</h1>
+            
+            <form class="signin-form">
+                <div class="form-group">
+                    <label for="emailPhone" class="form-label">Email/Phone:</label>
+                    <input type="text" id="emailPhone" class="form-input" placeholder="">
+                </div>
+                
+                <div class="form-group">
+                    <label for="password" class="form-label">Password:</label>
+                    <input type="password" id="password" class="form-input" placeholder="">
+                </div>
+                
+                <button type="submit" class="signin-submit-btn">Sign In</button>
+            </form>
+            
+            <div class="social-login">
+                <button class="social-btn google-btn">
+                    <span class="google-icon"></span>
+                    Continue with Google
+                </button>
+                <button class="social-btn apple-btn">
+                    <span class="apple-icon"></span>
+                    Continue with Apple
+                </button>
+            </div>
+            
+            <div class="signin-footer">
+                <button class="back-btn" id="backToBooking">Back</button>
+                <a href="#" class="register-link" id="goToRegister">Don't an Account?  |  Register</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div class="modal-overlay register-modal" id="registerModal">
+        <div class="register-container">
+            <div class="register-logo">CINEMA FLIX</div>
+            <h1 class="register-title">Register</h1>
+            
+            <form class="register-form">
+                <div class="form-group">
+                    <label for="registerName" class="form-label">Name:</label>
+                    <input type="text" id="registerName" class="form-input" placeholder="">
+                </div>
+                
+                <div class="form-group">
+                    <label for="registerEmailPhone" class="form-label">Email/Phone:</label>
+                    <input type="text" id="registerEmailPhone" class="form-input" placeholder="">
+                </div>
+                
+                <div class="form-group">
+                    <label for="registerPassword" class="form-label">Password:</label>
+                    <input type="password" id="registerPassword" class="form-input" placeholder="">
+                </div>
+                
+                <div class="form-group">
+                    <label for="confirmPassword" class="form-label">Confirm Password:</label>
+                    <input type="password" id="confirmPassword" class="form-input" placeholder="">
+                </div>
+                
+                <button type="submit" class="register-submit-btn">Register</button>
+            </form>
+            
+            <div class="register-social-login">
+                <button class="social-btn register-google-btn">
+                    <span class="google-icon"></span>
+                    Continue with Google
+                </button>
+                <button class="social-btn register-apple-btn">
+                    <span class="apple-icon"></span>
+                    Continue with Apple
+                </button>
+            </div>
+            
+            <div class="register-footer">
+                <button class="back-btn" id="backToBookingFromRegister">Back</button>
+                <a href="#" class="signin-link" id="goToSignIn">Already have an Account?  |  Sign in</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Seat Selection Page -->
+    <div class="page-overlay seat-selection-page" id="seatSelectionPage">
+        <div class="seat-selection-container">
+            <div class="seat-selection-logo">CINEMA FLIX</div>
+            <div class="screen-label">screen</div>
+            
+            <div class="seat-grid-container">
+                <!-- Seat grid will be generated by JavaScript -->
+            </div>
+            
+            <div class="location-selector">
+                <div class="location-item" data-location="location 1">
+                    <div class="location-text">location 1</div>
+                </div>
+                <div class="location-item" data-location="location 2">
+                    <div class="location-text">location 2</div>
+                </div>
+                <div class="location-item" data-location="location 3">
+                    <div class="location-text">location 3</div>
+                </div>
+            </div>
+            
+            <div class="screen-type-selector">
+                <div class="screen-type-label">Screen Type</div>
+                <div class="screen-type-buttons">
+                    <button class="screen-type-btn" data-type="Hindi 2d">Hindi 2d</button>
+                    <button class="screen-type-btn" data-type="English 2d">English 2d</button>
+                    <button class="screen-type-btn" data-type="English 3d">English 3d</button>
+                </div>
+            </div>
+            
+            <div class="seat-legend">
+                <div class="legend-item">
+                    <div class="legend-box available"></div>
+                    <span>available</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-box selected"></div>
+                    <span>selected</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-box booked"></div>
+                    <span>booked</span>
+                </div>
+            </div>
+            
+            <div class="seat-selection-actions">
+                <button class="back-seat-btn" id="backFromSeatSelection">Back</button>
+                <button class="confirm-seat-btn" id="confirmSeatSelection">Confirm</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Payment Gateway Page -->
+    <div class="page-overlay payment-gateway-page" id="paymentGatewayPage">
+        <div class="payment-gateway-container">
+            <h1 class="payment-gateway-title">Payment gate way</h1>
+            <div class="payment-methods">
+                <button class="payment-method-btn upi-method-btn" id="selectUPI">
+                    <div class="payment-method-box">UPI Method</div>
+                </button>
+                <button class="payment-method-btn card-method-btn" id="selectCard">
+                    <div class="payment-method-box">Card Payment</div>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- UPI Payment Page -->
+    <div class="page-overlay upi-payment-page" id="upiPaymentPage">
+        <div class="upi-payment-container">
+            <h2 class="upi-payment-label">Enter UPI ID</h2>
+            <input type="text" class="upi-input" id="upiId" placeholder="">
+            <button class="pay-btn" id="payWithUPI">Pay</button>
+        </div>
+    </div>
+
+    <!-- Card Payment Page -->
+    <div class="page-overlay card-payment-page" id="cardPaymentPage">
+        <div class="card-payment-container">
+            <h2 class="card-payment-label">Enter Card Details</h2>
+            <div class="card-form">
+                <div class="card-form-row">
+                    <input type="text" class="card-input" placeholder="Card Number" id="cardNumber">
+                </div>
+                <div class="card-form-row">
+                    <input type="text" class="card-input" placeholder="MM/YY" id="cardExpiry">
+                    <input type="text" class="card-input" placeholder="CVV" id="cardCVV">
+                </div>
+                <div class="card-form-row">
+                    <input type="text" class="card-input" placeholder="Cardholder Name" id="cardName">
+                </div>
+            </div>
+            <button class="pay-btn" id="payWithCard">Pay</button>
+        </div>
+    </div>
+
+    <!-- Success/Thank You Page -->
+    <div class="page-overlay success-page" id="successPage">
+        <div class="success-container">
+            <div class="success-content">
+                <h1 class="thank-you-text">Thank You!</h1>
+                <div class="success-icon">✅</div>
+                <h2 class="seats-booked-text">Your Seats are Booked!</h2>
+                <h3 class="happy-booking-text">Happy Booking</h3>
+            </div>
+            <button class="continue-btn" id="continueFromSuccess">Continue</button>
+        </div>
+    </div>
+
+    <!-- Profile Page -->
+    <div class="page-overlay profile-page" id="profilePage">
+        <div class="profile-page-container">
+            <nav class="profile-top-bar">
+                <div class="profile-top-bar-container">
+                    <div class="profile-logo">CINEMA FLIX</div>
+                    <div class="profile-nav-items">
+                        <button class="profile-nav-button active">Movies</button>
+                        <button class="profile-nav-button">Events</button>
+                        <div class="profile-search-container">
+                            <input type="text" class="profile-search-input" placeholder="Search">
+                            <svg class="profile-search-icon" width="45" height="45" viewBox="0 0 45 45" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="20" cy="20" r="15" stroke="#000000" stroke-width="8" fill="none"/>
+                                <line x1="30" y1="30" x2="40" y2="40" stroke="#000000" stroke-width="8" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <button class="profile-nav-button home-btn">Home</button>
+                    </div>
+                </div>
+            </nav>
+            
+            <div class="profile-content">
+                <div class="profile-upload-section">
+                    <div class="profile-photo-circle"></div>
+                    <div class="upload-photo-text">Upload Photo ✏️</div>
+                </div>
+                
+                <div class="profile-form-section">
+                    <div class="profile-form-group">
+                        <label class="profile-form-label">Name:</label>
+                        <input type="text" class="profile-form-input" id="profileName">
+                        <span class="edit-icon">✏️</span>
+                    </div>
+                    <div class="profile-form-group">
+                        <label class="profile-form-label">Email:</label>
+                        <input type="email" class="profile-form-input" id="profileEmail">
+                        <span class="edit-icon">✏️</span>
+                    </div>
+                    <div class="profile-form-group">
+                        <label class="profile-form-label">location</label>
+                        <input type="text" class="profile-form-input" id="profileLocation">
+                        <span class="edit-icon">✏️</span>
+                    </div>
+                    <button class="change-password-btn">Change Password</button>
+                    <button class="save-profile-btn">Save</button>
+                </div>
+            </div>
+            
+            <button class="view-history-btn" id="viewHistoryBtn">View History</button>
+        </div>
+    </div>
+
+    <!-- User History Page -->
+    <div class="page-overlay user-history-page" id="userHistoryPage">
+        <div class="user-history-container">
+            <div class="user-history-logo">CINEMA FLIX</div>
+            <h2 class="user-history-title">user history page</h2>
+            <div class="transaction-list">
+                <div class="transaction-item success">all transaction list</div>
+                <div class="transaction-item">all transaction list</div>
+                <div class="transaction-item success">all transaction list</div>
+                <div class="transaction-item">all transaction list</div>
+                <div class="transaction-item">all transaction list</div>
+            </div>
+            <button class="back-home-btn" id="backHomeFromHistory">Back Home</button>
+        </div>
+    </div>
+
+    <!-- Movie Detail Page -->
+    <div class="page-overlay movie-detail-page" id="movieDetailPage">
+        <div class="movie-detail-container">
+            <div class="movie-detail-logo">CINEMA FLIX</div>
+            <div class="movie-detail-search">
+                <input type="text" class="movie-search-input" placeholder="Search">
+                <svg class="movie-search-icon" width="51" height="48" viewBox="0 0 51 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="20" cy="20" r="15" stroke="#000000" stroke-width="8" fill="none"/>
+                    <line x1="30" y1="30" x2="40" y2="40" stroke="#000000" stroke-width="8" stroke-linecap="round"/>
+                </svg>
+            </div>
+            
+            <div class="movie-categories">
+                <div class="category-tabs">top 10 hindi top 10 english top 10 sci-fi New on box office</div>
+            </div>
+            
+            <h1 class="movie-title">Kantara Chapter-1</h1>
+            
+            <div class="movie-cards-grid">
+                <div class="movie-card-small"></div>
+                <div class="movie-card-small"></div>
+                <div class="movie-card-small"></div>
+                <div class="movie-card-small"></div>
+                <div class="movie-card-small"></div>
+                <div class="movie-card-small"></div>
+                <div class="movie-card-small"></div>
+                <div class="movie-card-small"></div>
+                <div class="movie-card-small"></div>
+                <div class="movie-card-small"></div>
+            </div>
+            
+            <div class="ad-label">ad</div>
+            <button class="back-home-movie-btn" id="backHomeFromMovie">Back Home</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
