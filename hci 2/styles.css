@@ -743,18 +743,18 @@ body {
 
 .google-btn {
     position: absolute;
-    left: 1186px;
-    top: 372px;
+    left: 300px;
+    top: 390px;
     width: 611px;
-    height: 74px;
+    height: 80px;
 }
 
 .apple-btn {
     position: absolute;
-    left: 1491px;
-    top: 790px;
-    width: 315px;
-    height: 77px;
+    left: 300px;
+    top: 521px;
+    width: 611px;
+    height: 80px;
 }
 
 .google-icon {
@@ -792,8 +792,8 @@ body {
 
 .back-btn {
     position: absolute;
-    left: 414px;
-    top: 15px;
+    left: 563px;
+    top: -11px;
     font-family: 'Inter', sans-serif;
     font-weight: 700;
     font-size: 40px;
@@ -803,7 +803,7 @@ body {
     border: none;
     cursor: pointer;
     width: 97px;
-    height: 48px;
+    height: 58px;
     text-align: left;
 }
 
@@ -813,16 +813,16 @@ body {
 
 .register-link {
     position: absolute;
-    left: 0;
-    top: 68px;
+    left: 88px;
+    top: 120px;
     font-family: 'Inter', sans-serif;
     font-weight: 700;
-    font-size: 25px;
+    font-size: 28px;
     line-height: 1.21em;
     color: #000000;
     text-decoration: none;
-    width: 360px;
-    height: 30px;
+    width: 480px;
+    height: 35px;
     text-align: center;
 }
 
@@ -974,7 +974,7 @@ body {
 
 .register-google-btn {
     position: absolute;
-    left: 1186px;
+    left: 300px;
     top: 390px;
     width: 611px;
     height: 74px;
@@ -982,7 +982,7 @@ body {
 
 .register-apple-btn {
     position: absolute;
-    left: 1186px;
+    left: 300px;
     top: 521px;
     width: 611px;
     height: 74px;
@@ -994,8 +994,8 @@ body {
 
 .register-footer .back-btn {
     position: absolute;
-    left: 1600px;
-    top: 882px;
+    left: 790px;
+    top: 743px;
     font-family: 'Inter', sans-serif;
     font-weight: 700;
     font-size: 40px;
@@ -1005,7 +1005,7 @@ body {
     border: none;
     cursor: pointer;
     width: 97px;
-    height: 48px;
+    height: 58px;
     text-align: left;
 }
 
@@ -1015,16 +1015,16 @@ body {
 
 .signin-link {
     position: absolute;
-    left: 359px;
-    top: 1015px;
+    left: 339px;
+    top: 917px;
     font-family: 'Inter', sans-serif;
     font-weight: 700;
-    font-size: 25px;
+    font-size: 28px;
     line-height: 1.21em;
     color: #000000;
     text-decoration: none;
-    width: 435px;
-    height: 30px;
+    width: 480px;
+    height: 35px;
     text-align: center;
 }
 
@@ -1103,6 +1103,7 @@ body {
    ============================================ */
 .seat-selection-container {
     position: relative;
+    align-self: center;
     width: 1920px;
     height: 1080px;
     background: #817878;
@@ -1139,9 +1140,9 @@ body {
 
 .seat-grid-container {
     position: absolute;
-    left: 898px;
+    left: 1141px;
     top: 70px;
-    width: 977px;
+    width: 571px;
     height: 735px;
     background: #D9D9D9;
 }
@@ -1440,6 +1441,7 @@ body {
 .card-input {
     flex: 1;
     height: 67px;
+    width: 200px;
     background: transparent;
     border: none;
     border-bottom: 1px solid #000000;
